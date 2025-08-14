@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHAN 2025 — Kenya vs Zambia Ticket Validation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #007A33;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+    }
+    main {
+      max-width: 500px;
+      margin: 2em auto;
+      background: #fff;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    .result {
+      text-align: center;
+      padding: 1em;
+      margin-bottom: 1em;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .valid {
+      background-color: #d4edda;
+      color: #155724;
+    }
+    .invalid {
+      background-color: #f8d7da;
+      color: #721c24;
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .history {
+      margin-top: 2em;
+    }
+    .history-item {
+      padding: 0.5em;
+      border-bottom: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CHAN 2025 — Kenya vs Zambia</h1>
+    <p>Sunday 17th, 3:00 PM — Moi International Sports Centre</p>
+  </header>
+  <main>
+    <div id="result" class="result valid">Valid Ticket</div>
+    <h2>Ticket Details</h2>
+    <p><strong>Match:</strong> Kenya vs Zambia</p>
+    <p><strong>Date & Time:</strong> Sunday 17th at 3:00 PM</p>
+    <p><strong>Venue:</strong> Moi International Sports Centre</p>
+
+    <button onclick="checkIn()">Check In Now</button>
+
+    <div class="history">
+      <h3>Scan History</h3>
+      <div id="history-list">No scans yet</div>
+    </div>
+  </main>
+  <script>
+    function checkIn() {
+      const historyList = document.getElementById('history-list');
+      const now = new Date().toLocaleString();
+      historyList.innerHTML = `<div class='history-item'>Admitted at ${now}</div>`;
+    }
+  </script>
+</body>
+</html>
